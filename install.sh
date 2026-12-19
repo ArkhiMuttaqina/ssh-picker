@@ -1,6 +1,7 @@
 #!/usr/bin/env sh
 set -eu
 
+# shellcheck disable=SC2034 # kept for humans and release tooling
 VERSION="1.0.0"
 DEFAULT_RAW_BASE="https://raw.githubusercontent.com/ArkhiMuttaqina/ssh-picker/main"
 raw_base="${SSHPICK_RAW_BASE:-$DEFAULT_RAW_BASE}"
